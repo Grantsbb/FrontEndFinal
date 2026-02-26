@@ -37,9 +37,16 @@ body {
 h1, h2, h3 {
   font-family: 'Tangerine', 'Helvetica Neue', sans-serif;
 }
-
+h1 {
+text-align: center;
+  padding: 2rem 0;
+  font-size: 5rem;
+}
 h2 {
   font-size: 4rem;
+}
+h3{
+    font-size: 2.5rem;
 }
 
 p {
@@ -51,4 +58,19 @@ p {
 }
 .btn:hover{
     background-color: var(--color-accent);
+}
+
+.card {
+  background-color: var(--color-primary);
+  border: none;
+}
+
+.subscription {
+    background-color: var(--color-accent);
+}
+
+.recipe-picture{
+    max-width: 50%;
+    display:block;
+    margin: 0 auto;
 }
