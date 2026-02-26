@@ -1,0 +1,15 @@
+:root {
+  --color-primary: #C5D1EB;
+  --color-secondary: #92AFD7;
+  --color-tertiary: #5A7684;
+  --color-accent: #395B50;
+  --color-contrast: #1F2F16;
+}
+
+nav {
+    background-color: var(--color-tertiary);
+}
+
+body {
+  background-color: var(--color-secondary);
+}
